@@ -6,13 +6,7 @@ Help the user authenticate to a release destination while keeping secret handlin
 
 ## Authentication
 
-If you are prompted for authentication, terminate the connection, and reconnect to the release destination using the key at
-
-```bash
-~/.ssh/id_rsa
-```
-
-in the `ssh` command.
+If you are prompted for authentication, terminate the connection, and reconnect to the release destination using the key at in the `ssh` command.
 
 ## Safety
 
